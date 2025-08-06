@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Movie List App</title>
+  <!-- Connects the CSS file to this page -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Movie List App</h1>
+
+  <!-- Text box for typing movie titles -->
+  <input type="text" id="movieInput" placeholder="Enter a movie title" />
+  
+  <!-- Buttons to do actions -->
+  <button onclick="addMovie()">Submit</button>         <!-- Adds movie -->
+  <button onclick="displayMovies()">Display List</button> <!-- Shows list -->
+  <button onclick="resetMovies()">Reset</button>       <!-- Clears everything -->
+
+  <!-- This is where the movie list will be shown -->
+  <div id="movieListDisplay">
+    <h2>Movies Entered:</h2>
+    <ul id="movieList"></ul> <!-- This list will be filled with movies -->
+  </div>
+
+  <!-- Connects the JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
